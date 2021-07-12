@@ -16,5 +16,7 @@ Finally, add the JSON data, it is formatted exactly like the normal language JSO
 
 `]}`
 
+_You can also easily override already existing language keys by just creating a key with an already existing name!_
 
+(For instance, if you wanted to replace "Zesty Bar" with something else, you'd set the key to Itm_ZestyBar)
 
